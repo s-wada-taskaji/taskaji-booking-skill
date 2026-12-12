@@ -1,0 +1,5 @@
+name: "taskaji_booking"
+title: "タスカジ予約"
+description: "タスカジで掃除を予約するときに、キャンペーンコードと過去に依頼した担当者の空きを確認し、候補日と候補者を提案してから予約し、カレンダー登録と受付回答の確認まで行う。"
+category: "Home"
+include_in_prompt: true
